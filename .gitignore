@@ -11,5 +11,6 @@
 !.gitignore
 !init.sh
 !AGENTS.md
+!/image/*
 /nvboard
 /fceux-am

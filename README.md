@@ -17,5 +17,4 @@
 ├── Makefile                
 └── README.md               
 
-```markdown
 ![cpu设计图](image/image1.png)
